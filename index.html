@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Request a private Maria Manic wrestling session. Worldwide booking inquiries welcome.">
+  <title>Maria Manic | Private Session Request</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-shade"></div>
+    <div class="hero-copy">
+      <p class="eyebrow">WORLDWIDE BOOKING INQUIRIES</p>
+      <h1>Maria Manic<br><span>Private Session Request</span></h1>
+      <p class="intro">Request a private wrestling or appearance session. Every inquiry is reviewed before a date, location, or booking is confirmed.</p>
+      <a class="button button-light" href="#request">Request a session <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="hero-tag">MANEATER · MARIA MANIC</div>
+  </header>
+
+  <main>
+    <section class="summary-grid" aria-label="Booking information">
+      <article class="summary-card">
+        <p class="eyebrow">BOOKING AREA</p>
+        <h2>Worldwide</h2>
+        <p>Travel and location details are discussed individually.</p>
+      </article>
+      <article class="summary-card">
+        <p class="eyebrow">TO REQUEST A DATE</p>
+        <h2>Choose your timing</h2>
+        <p>Submit your preferred date, time and location for review.</p>
+      </article>
+      <article class="summary-card">
+        <p class="eyebrow">PLEASE NOTE</p>
+        <h2>Request first</h2>
+        <p>Submitting this form is not a confirmed booking or payment request.</p>
+      </article>
+    </section>
+
+    <section class="rates">
+      <div class="section-heading">
+        <p class="eyebrow">SESSION RATES</p>
+        <h2>Choose your session length</h2>
+      </div>
+      <div class="rate-grid">
+        <article class="rate-card"><p>1 HOUR</p><strong>$500</strong><span>Starting rate</span></article>
+        <article class="rate-card featured"><p>90 MINUTES</p><strong>$750</strong><span>Starting rate</span></article>
+        <article class="rate-card"><p>2 HOURS</p><strong>$1,100</strong><span>Starting rate</span></article>
+      </div>
+      <p class="fineprint">Rates are displayed in USD. Travel, venue and other arrangements may affect the final quote. Confirm all details directly before making any payment.</p>
+    </section>
+
+    <form id="request" class="form-shell">
+      <div class="form-title">
+        <p class="eyebrow">PRIVATE BOOKING INQUIRY</p>
+        <h2>Request your session</h2>
+        <p>Complete the sections below. Required fields are marked with an asterisk.</p>
+      </div>
+
+      <section class="form-section">
+        <div class="section-number">1</div>
+        <div class="section-content">
+          <h3>About you</h3><p class="section-sub">Who is requesting the session?</p>
+          <label>Full name <b>*</b><input name="name" autocomplete="name" placeholder="First and last name" required></label>
+          <label>Email address <b>*</b><input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+          <label>Phone / WhatsApp (with country code)<input name="phone" type="tel" placeholder="+1 555 000 0000"></label>
+          <label class="check-row"><input type="checkbox" name="age" required><span>I confirm that I am 18 years of age or older. <b>*</b></span></label>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <div class="section-number">2</div>
+        <div class="section-content">
+          <h3>Preferred date & location</h3><p class="section-sub">Worldwide inquiries are welcome. Availability and travel are subject to confirmation.</p>
+          <label>Preferred date <b>*</b><input name="date" type="date" required></label>
+          <label>Preferred start time <b>*</b><input name="time" type="time" required></label>
+          <label>City <b>*</b><input name="city" placeholder="City" required></label>
+          <label>State / region<input name="region" placeholder="State, province or region"></label>
+          <label>Country <b>*</b><input name="country" placeholder="Country" required></label>
+          <label>Venue / location preference<select name="venue"><option value="">Select one</option><option>Venue to be discussed</option><option>Hotel / accommodation (subject to approval)</option><option>Gym or wrestling facility</option><option>Event / appearance venue</option><option>Other</option></select></label>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <div class="section-number">3</div>
+        <div class="section-content">
+          <h3>Session details</h3><p class="section-sub">Select a duration and tell us what you have in mind.</p>
+          <fieldset><legend>Session length <b>*</b></legend>
+            <label class="choice"><input type="radio" name="duration" value="1 hour — $500" required><span><strong>1 hour</strong><em>$500 USD</em></span></label>
+            <label class="choice"><input type="radio" name="duration" value="90 minutes — $750"><span><strong>90 minutes</strong><em>$750 USD</em></span></label>
+            <label class="choice"><input type="radio" name="duration" value="2 hours — $1,100"><span><strong>2 hours</strong><em>$1,100 USD</em></span></label>
+          </fieldset>
+          <fieldset><legend>Type of inquiry <b>*</b></legend>
+            <label class="choice"><input type="checkbox" name="session" value="Private wrestling session"><span>Private wrestling session</span></label>
+            <label class="choice"><input type="checkbox" name="session" value="Semi-competitive wrestling"><span>Semi-competitive wrestling</span></label>
+            <label class="choice"><input type="checkbox" name="session" value="Wrestling training / skills"><span>Wrestling training / skills</span></label>
+            <label class="choice"><input type="checkbox" name="session" value="Fitness / strength session"><span>Fitness / strength session</span></label>
+            <label class="choice"><input type="checkbox" name="session" value="Photo / video collaboration"><span>Photo / video collaboration</span></label>
+            <label class="choice"><input type="checkbox" name="session" value="Appearance / meet and greet"><span>Appearance / meet and greet</span></label>
+            <label class="choice"><input type="checkbox" name="session" value="Other — see notes"><span>Other — explain in the notes</span></label>
+          </fieldset>
+          <label>Preferred session details <textarea name="details" rows="4" placeholder="Share your goals, experience level, and any relevant details."></textarea></label>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <div class="section-number">4</div>
+        <div class="section-content">
+          <h3>Screening & safety</h3><p class="section-sub">All requests are reviewed. Please provide enough information to help assess your inquiry.</p>
+          <label>Have you participated in a supervised wrestling session before?<select name="experience"><option value="">Select one</option><option>Yes</option><option>No</option><option>Some training / experience</option></select></label>
+          <label>Relevant experience or references<textarea name="references" rows="3" placeholder="Optional: describe relevant training, experience or references."></textarea></label>
+          <label class="check-row"><input type="checkbox" name="safety" required><span>I understand that any physical activity must be agreed in advance, conducted within mutually agreed boundaries, and may be declined for safety reasons. <b>*</b></span></label>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <div class="section-number">5</div>
+        <div class="section-content">
+          <h3>Anything else?</h3>
+          <label>Additional notes<textarea name="notes" rows="4" placeholder="Questions, accessibility needs, scheduling flexibility, or other information."></textarea></label>
+          <label class="check-row"><input type="checkbox" name="terms" required><span>I understand this is a request only. No session is confirmed until availability, location, terms and any required arrangements are confirmed in writing. <b>*</b></span></label>
+          <button class="button submit-button" type="submit">Send my request <span aria-hidden="true">→</span></button>
+          <p class="submit-note">Your email app will open with your completed request addressed to the booking contact. Review it and press Send to submit.</p>
+          <p id="form-message" class="form-message" role="status"></p>
+        </div>
+      </section>
+    </form>
+  </main>
+
+  <footer>
+    <p class="eyebrow">MARIA MANIC · MANEATER</p>
+    <p>Worldwide booking inquiries · All requests subject to review and confirmation.</p>
+    <a href="mailto:mariamanicwrestlings@gmail.com">mariamanicwrestlings@gmail.com</a>
+    <small>© <span id="year"></span> Maria Manic. All rights reserved.</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
